@@ -1,0 +1,40 @@
+body{
+    font-family: arial, sans-serif;
+    background-color: #f2f2f2;
+    text-align: center;
+    padding-top: 50px;
+}
+
+h1{
+    color: #003366;
+}
+
+p{
+    font-size: 20px;
+    color: #333333;
+}
+
+#b1{
+    background-color: #003366;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+#b2{
+    background-color: #66050a;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+
+#b1:hover{
+    background-color: #0055aa;
+}
+
+#b2:hover{
+    background-color: #af0911;
+}
